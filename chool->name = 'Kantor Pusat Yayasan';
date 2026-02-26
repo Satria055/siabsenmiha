@@ -1,0 +1,14 @@
+[90m= [39m[34;4mApp\Models\School[39;24m {#6623
+    [34mid[39m: [35m1[39m,
+    [34mname[39m: "[32mKantor Pusat Yayasan[39m",
+    [34mlogo[39m: [36mnull[39m,
+    [34mslug[39m: "[32mkantor-pusat[39m",
+    [34mlevel[39m: "[32myayasan[39m",
+    [34maddress[39m: "[32mAlamat Pusat[39m",
+    [34mlatitude[39m: "[32m-8.17560000[39m",
+    [34mlongitude[39m: "[32m113.69510000[39m",
+    [34mradius_meters[39m: [35m100[39m,
+    [34mcreated_at[39m: "[32m2026-01-13 16:09:12[39m",
+    [34mupdated_at[39m: "[32m2026-01-13 16:09:12[39m",
+  }
+

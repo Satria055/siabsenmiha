@@ -1,0 +1,33 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#2228
+    [34mall[39m: [
+      [34;4mApp\Models\School[39;24m {#6677
+        [34mid[39m: [35m1[39m,
+        [34mname[39m: "[32mKantor Pusat Yayasan[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6676
+        [34mid[39m: [35m2[39m,
+        [34mname[39m: "[32mSMP Plus Cordova[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6675
+        [34mid[39m: [35m3[39m,
+        [34mname[39m: "[32mMTs Mabadi'ul Ihsan[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6674
+        [34mid[39m: [35m4[39m,
+        [34mname[39m: "[32mSMA Plus Cordova[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6673
+        [34mid[39m: [35m5[39m,
+        [34mname[39m: "[32mSMK Cordova[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6672
+        [34mid[39m: [35m6[39m,
+        [34mname[39m: "[32mMA Mabadi'ul Ihsan[39m",
+      },
+      [34;4mApp\Models\School[39;24m {#6671
+        [34mid[39m: [35m7[39m,
+        [34mname[39m: "[32mMadrasah Diniyah[39m",
+      },
+    ],
+  }
+
